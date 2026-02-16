@@ -7,3 +7,5 @@ class CreditCardInformation:
         self.card_expiry_month = card_expiry_month
         self.card_expiry_year = card_expiry_year
         self.card_type = card_type
+
+
